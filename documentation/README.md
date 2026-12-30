@@ -15,10 +15,10 @@ Requires Python 3.9+ and curl. Run from this project’s root:
   docs_fetcher="$(mktemp)"
   trap 'rm -f "$docs_fetcher"' EXIT
   curl --fail --silent --show-error --location \
-    https://raw.githubusercontent.com/spaceport-dev/documentation/4b74402c016f74ae51c6a3d10cce097689b9b597/fetch.py \
+    https://raw.githubusercontent.com/spaceport-dev/documentation/53dba4a140808a0fedc4e82946dea69d5f08bc4c/fetch.py \
     --output "$docs_fetcher"
   python3 "$docs_fetcher" \
-    --revision 4b74402c016f74ae51c6a3d10cce097689b9b597 \
+    --revision 53dba4a140808a0fedc4e82946dea69d5f08bc4c \
     --destination documentation
 )
 ```
